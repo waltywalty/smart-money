@@ -1933,3 +1933,24 @@ stale baseline is visible as one.
 ```b4state
 {"vantage": "ci", "stamp": "2026-12-04T06:19Z", "epoch": 1796365182, "resolving": 116, "failed": ["https://arena.ai/leaderboard/text/coding-no-style-control", "https://arena.ai/leaderboard/text/overall-no-style-control", "https://international.tse.jus.br/en", "https://lmarena.ai/leaderboard", "https://thegameawards.com/nominees/game-of-the-year", "https://www.bloomberg.com/billionaires/", "https://www.gov.il/en/departments/central-elections-committee/govil-landing-page", "https://www.maine.gov/sos", "https://www.nass.usda.gov/Publications/Reports_By_Title/"]}
 ```
+| 2026-12-05T14:41Z | ci | 125 | **114** | 11 | 0 | 0 both, 11 ci-only, 0 vm-only (vm 2573.4h old) | **0** | 5091 |
+
+<details><summary>2026-12-05T14:41Z [ci] - not 2xx (11)</summary>
+
+- `403` https://lmarena.ai/leaderboard  (8 markets, $5,536,045)  `cf-ray=a653cf927c06b57f-PDX server=cloudflare`
+- `403` https://thegameawards.com/nominees/game-of-the-year  (18 markets, $1,013,211)  `cf-ray=a653cfa2eb600ccf-PDX server=cloudflare`
+- `403` https://arena.ai/leaderboard/text/overall-no-style-control  (78 markets, $292,361)  `cf-ray=a653cf882841dfd2-PDX server=cloudflare`
+- `403` https://www.maine.gov/sos  (3 markets, $34,894)  `server=CloudFront`
+- `403` https://international.tse.jus.br/en  (16 markets, $26,156)  `server=AkamaiGHost`
+- `302` https://www.imf.org/external/np/fin/data/rms_rep.aspx  (1 markets, $13,629)  `-`
+- `403` https://www.bloomberg.com/billionaires/  (52 markets, $8,090)  `retry-after=0 server=Varnish x-served-by=cache-bfi-kbfi7400032-BFI`
+- `403` https://data.worldbank.org/indicator/SI.POV.GINI?locations=US  (1 markets, $6,208)  `cf-ray=a653cf897e6c302c-PDX server=cloudflare`
+- `403` https://arena.ai/leaderboard/text/coding-no-style-control  (1 markets, $0)  `cf-ray=a653cf883e7820eb-PDX server=cloudflare`
+- `403` https://www.gov.il/en/departments/central-elections-committee/govil-landing-page  (1 markets, $0)  `cf-ray=a653cfb228d08864-PDX server=cloudflare`
+- `404` https://www.nass.usda.gov/Publications/Reports_By_Title/  (4 markets, $0)  `-`
+
+</details>
+
+```b4state
+{"vantage": "ci", "stamp": "2026-12-05T14:41Z", "epoch": 1796481707, "resolving": 114, "failed": ["https://arena.ai/leaderboard/text/coding-no-style-control", "https://arena.ai/leaderboard/text/overall-no-style-control", "https://data.worldbank.org/indicator/SI.POV.GINI?locations=US", "https://international.tse.jus.br/en", "https://lmarena.ai/leaderboard", "https://thegameawards.com/nominees/game-of-the-year", "https://www.bloomberg.com/billionaires/", "https://www.gov.il/en/departments/central-elections-committee/govil-landing-page", "https://www.imf.org/external/np/fin/data/rms_rep.aspx", "https://www.maine.gov/sos", "https://www.nass.usda.gov/Publications/Reports_By_Title/"]}
+```
