@@ -2055,3 +2055,23 @@ stale baseline is visible as one.
 ```b4state
 {"vantage": "ci", "stamp": "2026-12-10T21:19Z", "epoch": 1796937549, "resolving": 115, "failed": ["https://arena.ai/leaderboard/text/coding-no-style-control", "https://arena.ai/leaderboard/text/overall-no-style-control", "https://international.tse.jus.br/en", "https://lmarena.ai/leaderboard", "https://portwatch.imf.org/pages/chokepoint1", "https://thegameawards.com/nominees/game-of-the-year", "https://www.bloomberg.com/billionaires/", "https://www.gov.il/en/departments/central-elections-committee/govil-landing-page", "https://www.maine.gov/sos", "https://www.nass.usda.gov/Publications/Reports_By_Title/"]}
 ```
+| 2026-12-11T22:22Z | ci | 125 | **115** | 10 | 0 | 0 both, 10 ci-only, 0 vm-only (vm 2725.1h old) | **0** | 5087 |
+
+<details><summary>2026-12-11T22:22Z [ci] - not 2xx (10)</summary>
+
+- `403` https://lmarena.ai/leaderboard  (8 markets, $5,536,045)  `cf-ray=a687e2a4facb5122-MSP server=cloudflare`
+- `403` https://thegameawards.com/nominees/game-of-the-year  (18 markets, $1,013,211)  `cf-ray=a687e2b12f418596-MSP server=cloudflare`
+- `403` https://arena.ai/leaderboard/text/overall-no-style-control  (78 markets, $292,361)  `cf-ray=a687e299be228605-MSP server=cloudflare`
+- `0` https://www.nber.org/research/business-cycle-dating/business-cycle-dating-committee-announcements  (6 markets, $179,247)  `-`
+- `403` https://www.maine.gov/sos  (3 markets, $34,894)  `server=CloudFront`
+- `403` https://international.tse.jus.br/en  (16 markets, $26,156)  `server=AkamaiGHost`
+- `403` https://www.bloomberg.com/billionaires/  (52 markets, $8,090)  `retry-after=0 server=Varnish x-served-by=cache-chi-kmdw8640038-CHI`
+- `403` https://arena.ai/leaderboard/text/coding-no-style-control  (1 markets, $0)  `cf-ray=a687e299b9c5a22d-MSP server=cloudflare`
+- `403` https://www.gov.il/en/departments/central-elections-committee/govil-landing-page  (1 markets, $0)  `cf-ray=a687e2bd8ff0a1be-MSP server=cloudflare`
+- `404` https://www.nass.usda.gov/Publications/Reports_By_Title/  (4 markets, $0)  `-`
+
+</details>
+
+```b4state
+{"vantage": "ci", "stamp": "2026-12-11T22:22Z", "epoch": 1797027747, "resolving": 115, "failed": ["https://arena.ai/leaderboard/text/coding-no-style-control", "https://arena.ai/leaderboard/text/overall-no-style-control", "https://international.tse.jus.br/en", "https://lmarena.ai/leaderboard", "https://thegameawards.com/nominees/game-of-the-year", "https://www.bloomberg.com/billionaires/", "https://www.gov.il/en/departments/central-elections-committee/govil-landing-page", "https://www.maine.gov/sos", "https://www.nass.usda.gov/Publications/Reports_By_Title/", "https://www.nber.org/research/business-cycle-dating/business-cycle-dating-committee-announcements"]}
+```
