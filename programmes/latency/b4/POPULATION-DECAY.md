@@ -2377,3 +2377,22 @@ stale baseline is visible as one.
 ```b4state
 {"vantage": "ci", "stamp": "2026-12-27T12:03Z", "epoch": 1798373014, "resolving": 117, "failed": ["https://arena.ai/leaderboard/text/coding-no-style-control", "https://arena.ai/leaderboard/text/overall-no-style-control", "https://international.tse.jus.br/en", "https://lmarena.ai/leaderboard", "https://thegameawards.com/nominees/game-of-the-year", "https://www.bloomberg.com/billionaires/", "https://www.maine.gov/sos", "https://www.nass.usda.gov/Publications/Reports_By_Title/"]}
 ```
+| 2026-12-28T14:49Z | ci | 125 | **116** | 9 | 0 | 0 both, 9 ci-only, 0 vm-only (vm 3125.5h old) | **0** | 5091 |
+
+<details><summary>2026-12-28T14:49Z [ci] - not 2xx (9)</summary>
+
+- `403` https://lmarena.ai/leaderboard  (8 markets, $5,536,045)  `cf-ray=a7115e0a2a5c9007-MSP server=cloudflare`
+- `404` https://thegameawards.com/nominees/game-of-the-year  (18 markets, $1,013,211)  `cf-ray=a7115e0fdf758312-MSP server=cloudflare`
+- `0` https://www.who.int/emergencies/situations  (3 markets, $758,217)  `-`
+- `403` https://arena.ai/leaderboard/text/overall-no-style-control  (78 markets, $292,361)  `cf-ray=a7115dfdab52a201-MSP server=cloudflare`
+- `403` https://www.maine.gov/sos  (3 markets, $34,894)  `server=CloudFront`
+- `403` https://international.tse.jus.br/en  (16 markets, $26,156)  `server=AkamaiGHost`
+- `403` https://www.bloomberg.com/billionaires/  (52 markets, $8,090)  `retry-after=0 server=Varnish x-served-by=cache-chi-kmdw8640095-CHI`
+- `403` https://arena.ai/leaderboard/text/coding-no-style-control  (1 markets, $0)  `cf-ray=a7115dfdae1a9200-MSP server=cloudflare`
+- `404` https://www.nass.usda.gov/Publications/Reports_By_Title/  (4 markets, $0)  `-`
+
+</details>
+
+```b4state
+{"vantage": "ci", "stamp": "2026-12-28T14:49Z", "epoch": 1798469351, "resolving": 116, "failed": ["https://arena.ai/leaderboard/text/coding-no-style-control", "https://arena.ai/leaderboard/text/overall-no-style-control", "https://international.tse.jus.br/en", "https://lmarena.ai/leaderboard", "https://thegameawards.com/nominees/game-of-the-year", "https://www.bloomberg.com/billionaires/", "https://www.maine.gov/sos", "https://www.nass.usda.gov/Publications/Reports_By_Title/", "https://www.who.int/emergencies/situations"]}
+```
